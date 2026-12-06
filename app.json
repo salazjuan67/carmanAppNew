@@ -15,7 +15,7 @@
     },
     "ios": {
       "bundleIdentifier": "com.carmanapp.baires",
-      "buildNumber": "36",
+      "buildNumber": "37",
       "supportsTablet": true,
       "entitlements": {
         "aps-environment": "production"
