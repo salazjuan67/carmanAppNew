@@ -146,6 +146,9 @@ export const UI_CONFIG = {
   PULL_TO_REFRESH_THRESHOLD: 80,
 };
 
+/** WhatsApp al que se redirige al cliente al leer el QR (sin +). */
+export const WHATSAPP_CLIENT_PHONE = '5491140900088';
+
 // Expo Push en iOS y Android. OneSignal sigue apagado.
 export const NOTIFICATIONS_CONFIG = {
   ENABLED: true,

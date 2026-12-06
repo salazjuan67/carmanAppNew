@@ -1,5 +1,5 @@
 import { Sector, Vehicle } from '../types/vehicle';
-import { API_ENDPOINTS } from '../config/constants';
+import { API_ENDPOINTS, WHATSAPP_CLIENT_PHONE } from '../config/constants';
 import { format } from 'date-fns';
 
 export const normalizeSectorList = (sectores: Sector[]) => {
@@ -38,7 +38,7 @@ Hora de ingreso: ${entryTime}
 No obtendrá respuesta de ningún tipo por este medio.`;
 
   const encodedMessage = encodeURIComponent(whatsappMessage);
-  return `https://api.whatsapp.com/send/?phone=5491161435069&text=${encodedMessage}&type=phone_number&app_absent=0`;
+  return `https://api.whatsapp.com/send/?phone=${WHATSAPP_CLIENT_PHONE}&text=${encodedMessage}&type=phone_number&app_absent=0`;
 };
 
 export const dateFormat = (date: Date, formatString: string): string => {
